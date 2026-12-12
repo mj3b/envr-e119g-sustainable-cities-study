@@ -6,7 +6,7 @@
 
 | Coverage | Authority | Current constraint |
 | :--- | :--- | :--- |
-| Classes 1 and 2 have authored research packs | Archived syllabus (`SYL`), PDF pp. 3–7 and 9–16 | Later topics are mapped from the schedule; their readings have not been analyzed here |
+| Early class research packs and selected later reading analyses | Archived syllabus (`SYL`), PDF pp. 3–7 and 9–16 | The [reading map](assignments/assignment-04/course-learning.md) explains which sources informed the memo. The [final presentation guide](assignments/assignment-05/README.md) shows how the ideas informed a proposed test. |
 
 Current session-number corrections are recorded in the [course-session crosswalk](research/course-session-crosswalk.json). The [preservation index](research/preservation-index.json) distinguishes additional lecture/reading exports from material actually published in this repository. The schedule and earlier coverage account below are not proof that every later reading or recording has been analysed.
 
@@ -55,11 +55,11 @@ Source: `SYL`, PDF pp. 9–16. November 27 is the Thanksgiving break. The detail
 | [4](assignments/assignment-04/README.md) | Nov. 20 / 20% | Memo or blog, 1,300–1,500 words | Explain learning and translate it into practical approaches |
 | [5](assignments/assignment-05/README.md) | Dec. 11 / 20% | PowerPoint, 8 minutes | Present the learning trajectory and proposed strategies |
 
-Source: `SYL`, PDF pp. 3–6. Participation accounts for the remaining 20%. The syllabus lists October 20 for Assignment 3; confirm this date against the live course because it falls outside the listed Friday meeting pattern. The repository does not record a submission or a grade.
+The dates and weights come from the syllabus (`SYL`, PDF pp. 3–6). Participation accounts for the remaining 20%. This schedule gives no evidence of submission or grades.
 
-Assignment 1 drafting is authorized; the [memorandum draft](assignments/assignment-01/memorandum-draft.md) remains pending student review. See the [deliverable standard](standards/DELIVERABLES.md) for evidence selection, student review, and release records.
+The [assignment trail](assignments/README.md) connects all five stages. The [deliverable standard](standards/DELIVERABLES.md) explains the evidence and review responsibilities.
 
-## What later classes should change
+## Questions for applying course ideas
 
 | As coverage expands… | Add to the inquiry… |
 | :--- | :--- |

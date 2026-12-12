@@ -1,5 +1,11 @@
 # Record of AI systems and assistance
 
+## Final presentation and course closeout · December 11, 2026
+
+Mark narrated the final presentation and selected the shorter video export. Codex assisted with research comparisons, the script, slide design, presenter notes, timing, audio processing and video checks. A stock voice helped estimate timing during rehearsal. The final recording uses Mark’s voice. The presentation, recording, transcripts and feedback remain private.
+
+For the [closing audit](audit/2026-12-11-course-closeout.md), Codex and collaborating agents compared the public records, checked accessible passages, replayed the workflow and revised the reader guides and release documentation. The [access log](audit/2026-12-11-source-access.json) separates direct retrieval, indexed text and inaccessible documents. These checks added no human decisions, field observations or scholarly approvals. [ACT34 and ACT35](methods/ai-activity.json) document the two tasks separately.
+
 ## Assignment 4 course learning and source selection · November 15, 2026
 
 At Mark’s request, Codex and collaborating agents compared the memo with the submitted first and second assignments and the newly supplied 30-reading schedule. They inventoried current PDF access, inspected selected source passages and revised v0.8 so seven readings shape the argument and proposed response register. Sen remains the main evaluative principle; the other readings supply institutional, environmental and methodological distinctions. The [reading map](assignments/assignment-04/course-learning.md) records selection reasons and limits for all 30 readings.

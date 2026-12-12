@@ -1,8 +1,8 @@
 # Cerrillos: the proposed redesign and the permission to proceed
 
-[Home](../../README.md) / [Research](../README.md) / Cerrillos · [Read the draft](../../assignments/assignment-02/final-v011.md)
+[Home](../../README.md) / [Research](../README.md) / Cerrillos · [Read the locked memo](../../assignments/assignment-02/final-v011.md)
 
-This is a bounded documentary study of the Cerrillos Data Center proceedings in Chile, 2020–2024. The current object is how public instruments treated a proposed cooling redesign. Environmental outcomes remain outside the established evidence.
+The original court study covers 2020–2024. It examines how officials treated a proposed cooling redesign. The [participation inquiry](../../assignments/assignment-04/README.md) reaches back to the 2019 filing. The [final presentation guide](../../assignments/assignment-05/README.md) connects those records to a proposed public response register. The [closing audit](../../audit/2026-12-11-course-closeout.md) explains the attribution of Resolution 524/2020 and current source access.
 
 ## The question
 
@@ -35,7 +35,7 @@ The [current decision](../CURRENT.md) preserves alternatives, including adequate
 
 **B. GO — NARROWED COURT/INSTRUMENT QUESTION**
 
-The complete technical comparison remains blocked. Cerrillos is a computing-infrastructure case, with no established AI-workload cause. No implemented savings, aquifer recovery, net environmental benefit or representative agreement is established. Human interpretation and assignment review remain pending.
+The complete technical comparison remains blocked. Cerrillos is a computing-infrastructure case, with no established AI-workload cause. No implemented savings, aquifer recovery, net environmental benefit or representative agreement is established. The [15 later AI-assisted reviews](assignment-04/README.md) concern specific propositions. The source-fidelity gates retain their separate status.
 
 [Exact contribution and non-claims](../CURRENT.md) · [Verification notes](../../assignments/assignment-02/review-notes-v01.md) · [Measurement protocol](../../methods/MEASUREMENT.md)
 

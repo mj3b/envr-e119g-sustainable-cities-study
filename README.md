@@ -7,6 +7,8 @@ Mark Julius Banasihan · ENVR E-119g: Sustainable Cities · Public research reco
 
 What happens to residents’ water concerns after an agency rules their participation request late? This study follows the original Cerrillos Data Center proceedings in Chile, connecting a filing, the agency’s response and later court review. The current memo proposes a public response register that could make those connections easier to follow. Its usefulness with residents remains to be tested.
 
+**Course project complete · December 2026.** [Follow the final presentation’s example](assignments/assignment-05/README.md) or [inspect the closing audit](audit/2026-12-11-course-closeout.md). The proposal separates the time a resident spends finding a decision from the time an office takes to answer a follow-up question.
+
 ## Three notebooks to begin
 
 Click a notebook to read it on GitHub. No installation or API key is needed to read the guides and saved demonstration. The first two are reading guides; the third includes a small executable example.
@@ -24,7 +26,7 @@ Click a notebook to read it on GitHub. No installation or API key is needed to r
 | [Assignment 4 memo](assignments/assignment-04/memo.md) | What the research taught the author and how a city could apply it |
 | [Research record and AI disclosure](assignments/assignment-04/research-record.md) | Source-review method, selected prompts and outputs, completed checks and limitations |
 | [Fifteen Cerrillos claim reviews](research/cerrillos/assignment-04/README.md) | The real case record, separate from the fictional teaching notebook |
-| [Assignments 1–4](assignments/README.md) | How the question developed through the course |
+| [Assignments 1–5](assignments/README.md) | How the question developed through the course |
 | [Assignment 2 v0.11](assignments/assignment-02/final-v011.md) | The unchanged, author-selected earlier memo and its [locked checkpoint](https://github.com/mj3b/envr-e119g-sustainable-cities-study/releases/tag/v0.3.3) |
 
 ## What this research establishes

@@ -1,8 +1,8 @@
 # Research and course record
 
-[Home](../README.md) / Research · [Reader's guide](../docs/START-HERE.md)
+[Home](../README.md) / Research · [Reader's guide](../docs/START-HERE.ipynb)
 
-The current inquiry concerns environmental authorization and a proposed cooling redesign in Cerrillos. Earlier course work and case discovery explain how the inquiry developed; they remain available without competing with the current question.
+The Cerrillos study began with a question about environmental approval. It then followed a resident concern through the public record. The [final presentation guide](../assignments/assignment-05/README.md) shows how a city might make that record easier to use. The [closing audit](../audit/2026-12-11-course-closeout.md) distinguishes current access from earlier source inspection.
 
 ## Current work
 
@@ -11,6 +11,7 @@ The current inquiry concerns environmental authorization and a proposed cooling 
 | [Cerrillos case guide](cerrillos/README.md) | Understand the institutional question and its evidence boundary |
 | [Current decision](CURRENT.md) | Read the exact question, contribution, non-claims and fallback roles |
 | [Assignment 2](../assignments/assignment-02/README.md) | Read the author-approved final memo and its scoped lock record |
+| [Assignment 4](../assignments/assignment-04/README.md) | Follow the participation inquiry, proposed register and AI disclosure |
 | [Record-state snapshot](progress.json) | Reproduce counts from named records without treating them as research-quality scores |
 | [Methods](../methods/README.md) | Inspect source checking, quantitative reasoning and AI disclosure |
 

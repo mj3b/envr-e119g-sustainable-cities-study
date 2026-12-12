@@ -6,7 +6,7 @@
 
 | Current authorization | Governing brief | Responsibility |
 | :--- | :--- | :--- |
-| Assignment 2 review draft authorized; later deliverables remain preparation-only | Current assignment prompt and relevant course guidance; original prompt details still require the check recorded with the draft | Mark reviews the argument, personal voice, citations, and AI disclosure before any submission |
+| The five-assignment course project is complete. The final slides and recording remain private. | See the [assignment trail](../assignments/README.md) for each brief and its evidence limits. | Mark retains responsibility for the argument, voice, citations, disclosure and course submission. |
 
 [Assignment sequence](../COURSE-MAP.md#one-inquiry-across-five-assignments) · [Mark’s writing rules](WRITING.md) · [Research standard](RESEARCH.md) · [AI governance](../governance/AI-GOVERNANCE.md)
 
