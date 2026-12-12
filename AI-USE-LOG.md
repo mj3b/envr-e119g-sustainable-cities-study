@@ -1,5 +1,9 @@
 # Record of AI systems and assistance
 
+## Compatibility check · December 11, 2026
+
+After the [first post-merge run](https://github.com/mj3b/envr-e119g-sustainable-cities-study/actions/runs/48921463121) passed with a runtime warning, Codex inspected the three official GitHub Actions releases and their runtime declarations. It pinned those actions to full commit IDs in both workflows. Triggers, permissions, tests, artifact scope and the original release guard remain unchanged. [Change record](audit/2026-12-11-workflow-publication.json) · [ACT36](methods/ai-activity.json)
+
 ## Final presentation and course closeout · December 11, 2026
 
 Mark narrated the final presentation and selected the shorter video export. Codex assisted with research comparisons, the script, slide design, presenter notes, timing, audio processing and video checks. A stock voice helped estimate timing during rehearsal. The final recording uses Mark’s voice. The presentation, recording, transcripts and feedback remain private.
