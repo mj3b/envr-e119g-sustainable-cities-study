@@ -944,6 +944,30 @@
       "source_inspection_record": "audit/2026-12-11-source-access.json",
       "study_baseline": "ab45238a817dc239f9ac5710f2b7b84aeb2ca81a",
       "failures_and_limits": "The GitHub connector returned no workflow list at intake. GitHub CLI confirmed successful prior checks. A local comparison initially treated page fragments as URL differences. Checking the underlying URL resolved these differences without editing the evidence."
+    },
+    {
+      "id": "ACT36",
+      "date": "2026-12-11",
+      "record_created_at": "2026-12-12T02:52:24.622700+00:00",
+      "task": "Address GitHub runtime warnings during the course closeout",
+      "inputs_description": "Study integrity run 48921463121, official action release metadata and runtime declarations, both workflow files at a873e7413df0b542742d06d03d1ddf3943d829fe",
+      "output_description": "Exact GitHub Actions revisions in the integrity check and guarded publisher. New receipt and item-level publication record.",
+      "ai_provider": "OpenAI",
+      "interface": "Codex desktop, web, GitHub connector and CLI",
+      "model_family": "GPT-6",
+      "resolved_model_id": null,
+      "model_id_limitation": "Exact deployment ID, settings, tokens and cost unavailable.",
+      "prompt_availability": "Owner requested the closing repository audit. Private exchanges excluded.",
+      "ai_contribution": "Inspected runtime warnings, checked release tags against commit IDs and declared runtimes, prepared version changes and checked the bounded diff.",
+      "source_review_scope": "GitHub Actions metadata only. No change to the evidence or to scholarly decisions.",
+      "deterministic_operations": "Tag and action metadata comparison, workflow diff, publication and assurance checks. GitHub check results recorded separately on the pull request and merged commit.",
+      "live_jev_calls": 0,
+      "human_review": {
+        "basis": "Standing repository maintenance authorization.",
+        "new_source_review_decisions": false,
+        "independent_source_review": "not_recorded",
+        "course_submission": "not_performed_by_assistant"
+      }
     }
   ],
   "performed_without_model_judgment": [
