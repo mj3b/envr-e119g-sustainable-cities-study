@@ -62,3 +62,9 @@ Codex provided current assistance with the reader pages, specification, teaching
 ## Historical model-output evidence added November 15, 2026
 
 The Assignment 4 supplement now includes a [selected H16-C request and response](../assignments/assignment-04/selected-jev-diagnostic.json) from the October 15 diagnostic (October 16 UTC). The recorded model is `jev-1.13.0`. Its original Choice instructions and output are preserved with byte hashes. This expands the public documentation of historical use; it is not a new Jev execution or a change to the current zero-call Cerrillos graph. The synthetic expectation was AI-authored, and the selected disagreement supplies no independent accuracy or calibration estimate. [ACT32](ai-activity.json) records the extraction and document revision.
+
+## Final presentation and repository review · December 11, 2026
+
+OpenAI Codex (GPT-6 family, exact snapshot unavailable) assisted with the private presentation and public documentation. A local macOS stock voice supplied rehearsal timing. The final narration came from the author. Presentation tools and FFmpeg handled rendering, audio cleanup, tempo and pause adjustments, encoding and playback checks.
+
+For the [closing audit](../audit/2026-12-11-course-closeout.md), Codex and collaborating agents used the GitHub connector, GitHub CLI, Git, public web retrieval, PDF text extraction and Python. LangChain Core and LangGraph replayed existing annotations without inference or hosted tracing. No new Jev evaluation or independent human source review took place. See [ACT34 and ACT35](ai-activity.json).

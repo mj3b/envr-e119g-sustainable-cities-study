@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-12T02:48:42.992588+00:00",
+  "scope": "December 11 course closeout, reader navigation, status output, source access and reproducibility audit. No slides or recording.",
+  "base_commit": "ab45238a817dc239f9ac5710f2b7b84aeb2ca81a",
+  "authorization": "Owner request for a final audit and standing public maintenance and release authorization. No change to research gates.",
+  "reviewer": "Codex with collaborating Codex agents, AI-assisted review of the changes",
+  "files": [
+    {
+      "path": "AI-USE-LOG.md",
+      "sha256": "d64dfd9ea48b5459b5de9ad9823a0b7feed9d55311640972ac9fce3fa2496fac",
+      "basis": "Project-authored summaries of AI assistance, tool roles and scope",
+      "review_scope": "Task summaries only. No private exchanges, prompts, voice samples, credentials or new scholarly approvals.",
+      "disposition": "public"
+    },
+    {
+      "path": "BUILD-STATUS.md",
+      "sha256": "3fb7305f2b00a918744710db6b908328cabecaae03181a2a39ba5c5e504c3214",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "CITATION-POLICY.md",
+      "sha256": "f1e8607f19deb87cf8e43cfd86a0dab9ddac52293ad8180ccefd60143c90ba77",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "78a9b7d2e78962b9a2dc0eef87e418220d72b91d9a1ded8b9a047d7122733290",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "COURSE-MAP.md",
+      "sha256": "68e472478906f5283195fb06b468421c4aa01c3636fc3fca2de9ec5717034472",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "MEMORY.md",
+      "sha256": "ca89dbee65d1759d2f9511ff0493de0ee3213bba5b19b581d1e528fdbcdd638e",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b40a5a031d1237126b4b3d93f7683d151cb87274a1ca010d61cff8d712eed080",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "assignments/README.md",
+      "sha256": "e9fb0fd1c109eb7c16949bd753a40840cab9bce689a8e31bd5d435b92f0f0867",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "assignments/assignment-05/README.md",
+      "sha256": "6f0e76a9d074f3e10810b1110a0773b3c318ce0017ada78f882def58c740f5b8",
+      "basis": "Owner-authorized study summary and audit, public-source links and descriptive metadata",
+      "review_scope": "No applicant details, private course materials, feedback, grades or binaries added. Source access and review limits preserved.",
+      "disposition": "public"
+    },
+    {
+      "path": "audit/2026-12-11-course-closeout.md",
+      "sha256": "235bc2dc3fbfe619283bad5475f2c8cafd6e1028390129534a17b1e4c76d86a5",
+      "basis": "Owner-authorized study summary and audit, public-source links and descriptive metadata",
+      "review_scope": "No applicant details, private course materials, feedback, grades or binaries added. Source access and review limits preserved.",
+      "disposition": "public"
+    },
+    {
+      "path": "audit/2026-12-11-source-access.json",
+      "sha256": "64864c320bce0dc9d6f63899d1089d9c4f1d459570bfd08c2a5d88ab2fae52c7",
+      "basis": "Owner-authorized study summary and audit, public-source links and descriptive metadata",
+      "review_scope": "No applicant details, private course materials, feedback, grades or binaries added. Source access and review limits preserved.",
+      "disposition": "public"
+    },
+    {
+      "path": "docs/FACULTY-GUIDE.ipynb",
+      "sha256": "c0f91662165acece89daba0df745677323f7e247f5d1ddf3ecdfcb0598ed5a38",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "docs/START-HERE.ipynb",
+      "sha256": "fa768c5df78700e0411f68d3f6e11c43cef99780e2b88993a26c56c88d23ede5",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "docs/releases/README.md",
+      "sha256": "2a616c2f5b2a09bb00c19cff7719ae6bd71aa038a638e9cfe4df3d2e56d44614",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "docs/releases/v0.5.0.md",
+      "sha256": "891509b8dfe556af20271aa31cc92bc53fd08cb1a9bca85f7c3cb3e1682be14f",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "methods/AI-SYSTEMS.md",
+      "sha256": "d03c3e9df0a7b43123b2c10c0d9b5528756beb70a12166da3a22ca72ac9c4804",
+      "basis": "Project-authored summaries of AI assistance, tool roles and scope",
+      "review_scope": "Task summaries only. No private exchanges, prompts, voice samples, credentials or new scholarly approvals.",
+      "disposition": "public"
+    },
+    {
+      "path": "methods/ai-activity.json",
+      "sha256": "bbf32b087d58389e38cc84be756bd7c53a4118d38e451026be9b0f021f650200",
+      "basis": "Project-authored summaries of AI assistance, tool roles and scope",
+      "review_scope": "Task summaries only. No private exchanges, prompts, voice samples, credentials or new scholarly approvals.",
+      "disposition": "public"
+    },
+    {
+      "path": "research/README.md",
+      "sha256": "d016f8c21d7eb02a387189fbc78c222071c52a4e183a96479ef1f68498867772",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "research/cerrillos/README.md",
+      "sha256": "7cdfd37ee188a8613fd9d516edbbc731b1a82a462b284e2022593cd4f6832f84",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    },
+    {
+      "path": "scripts/status.py",
+      "sha256": "64d0f72c55de034b25720525272f645d87a023abee956262d30d5d8279075736",
+      "basis": "Project-authored status labels",
+      "review_scope": "Only informational output changes. No new network, data access or evaluation behavior.",
+      "disposition": "public"
+    },
+    {
+      "path": "standards/DELIVERABLES.md",
+      "sha256": "0494cdcd6caa38b2864a668c5fae677522ce22709f2757b742fb642aff034927",
+      "basis": "Project-authored documentation, reader navigation and status metadata",
+      "review_scope": "Navigation, scope, version and publication limits. No private paths, raw course files or personal records added.",
+      "disposition": "public"
+    }
+  ],
+  "generated_receipt": "governance/evaluation-results.json generated separately after this manifest. The receipt indexes the manifest. Git records both generated files."
+}

@@ -2,7 +2,7 @@
 
 [Home](../../README.md) / Releases · [Reader's guide](../START-HERE.ipynb) · [Current work](../../BUILD-STATUS.md)
 
-Use [v0.3.3](https://github.com/mj3b/envr-e119g-sustainable-cities-study/releases/tag/v0.3.3) for the author-approved final memo. The [release notes](v0.3.3.md) explain its scope and provide a reading route. The [latest-release link](https://github.com/mj3b/envr-e119g-sustainable-cities-study/releases/latest) leads to the current regular release as the repository develops.
+The [course closeout](v0.5.0.md) connects all five assignments. Use [v0.3.3](https://github.com/mj3b/envr-e119g-sustainable-cities-study/releases/tag/v0.3.3) for the author-approved Assignment 2 memo. The [release notes](v0.3.3.md) explain its scope and provide a reading route. The [latest-release link](https://github.com/mj3b/envr-e119g-sustainable-cities-study/releases/latest) leads to the current regular release as the repository develops.
 
 ## What a release establishes
 
@@ -12,6 +12,7 @@ Prereleases identify previews of a repository edition. The earlier `review` tags
 
 | Checkpoint | Scope |
 | :--- | :--- |
+| [v0.5.0](v0.5.0.md) | Course closeout, Assignment 4 v0.8, final presentation guide, source access and replay results |
 | [v0.4.0](v0.4.0.md) | Three notebook entry points, Assignment 4 memo and claim-review record, publication audit and maintained review workflow |
 | [v0.3.3](v0.3.3.md) | Author-approved Assignment 2 v0.11, exact argument lock, final export identity and current navigation; no course submission inferred |
 | [v0.3.2](v0.3.2.md) | Earlier course/assignment integration and preserved research records |

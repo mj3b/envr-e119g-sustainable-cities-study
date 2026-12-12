@@ -1,0 +1,117 @@
+{
+  "date_local": "2026-12-11",
+  "timezone": "America/New_York",
+  "scope": "Eleven original case links and one separate memo citation. Direct HTTPS retrieval plus an indexed view for S02. Resolution numbers and source IDs follow the preserved records.",
+  "baseline": "research/cerrillos/assignment-04/cases.json",
+  "limits": "A response code describes this access attempt. A content hash compares bytes only. No human source decision, case label or gate changed.",
+  "records": [
+    {
+      "source": "S01",
+      "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "http_status": 200,
+      "received": "PDF",
+      "sha256": "604b63b8936bad680bc274a4a57068cf5b96c2f1b67d85ba083ed9cfa0f86386",
+      "comparison": "matched",
+      "inspection": "PDF pp. 70–72, disposition and assessment scope"
+    },
+    {
+      "source": "S02",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/09/24/42460/01/1655814.pdf",
+      "http_status": 403,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "Direct retrieval failed. Indexed official PDF p. 1 inspected for the late-filing ruling. No PDF bytes compared."
+    },
+    {
+      "source": "S03",
+      "url": "https://tribunalambiental.cl/audiencia-r-271-270-2020-cerrillos-data-center/",
+      "http_status": 200,
+      "received": "non-PDF",
+      "sha256": "d994149adbb622860ed70d5834051c7b1fdd283c16d96ec68825c42e265e9320",
+      "comparison": "no baseline",
+      "inspection": "HTML title only"
+    },
+    {
+      "source": "S04",
+      "url": "https://firma.sea.gob.cl/publicaciones/d4/3d/2145803977.pdf",
+      "http_status": 200,
+      "received": "PDF",
+      "sha256": "0b002319555a867b60140e75df17d5012a2f4bd1babb39e6d2865a758a7f2306",
+      "comparison": "matched",
+      "inspection": "PDF p. 42, participation account"
+    },
+    {
+      "source": "S05",
+      "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2022/06/06/of_202299102452.pdf",
+      "http_status": 200,
+      "received": "PDF",
+      "sha256": "1df76b5908c6775a0886d960d99ac94bf1e2bd26bd33ccfc45eee31324c689ba",
+      "comparison": "no baseline",
+      "inspection": "First page, document identification only"
+    },
+    {
+      "source": "S06",
+      "url": "https://seia.sea.gob.cl/documentos/documento.php?idDocumento=2144189815",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    },
+    {
+      "source": "S07",
+      "url": "https://seia.sea.gob.cl/archivos/2019/08/23/2019-13-92-27_MOD.pdf",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    },
+    {
+      "source": "S08",
+      "url": "https://firma.sea.gob.cl/publicaciones/39/86/2145696824",
+      "http_status": 200,
+      "received": "PDF",
+      "sha256": "3916e8ab028a313b9e35060b158155cab50142763476144f59835b2ffe57b9c3",
+      "comparison": "matched",
+      "inspection": "PDF pp. 88–89, participation account"
+    },
+    {
+      "source": "S09",
+      "url": "https://seia.sea.gob.cl/archivos/2019/11/08/Res._Ex._N_0641.pdf",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    },
+    {
+      "source": "S10",
+      "url": "https://seia.sea.gob.cl/archivos/2020/04/12/Invalidacion_Cerrillos_Data_Center_1.pdf",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    },
+    {
+      "source": "S11",
+      "url": "https://seia.sea.gob.cl/archivos/2021/01/13/5bd_RE_524-2020.pdf",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    },
+    {
+      "source": "renunciation",
+      "url": "https://seia.sea.gob.cl/archivos/2024/09/12/Res._N_202413001362_firmada.pdf",
+      "http_status": 500,
+      "received": null,
+      "sha256": null,
+      "comparison": "unavailable",
+      "inspection": "No fresh inspection. Retain the existing citation and earlier access qualifications."
+    }
+  ]
+}

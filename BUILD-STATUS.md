@@ -1,12 +1,10 @@
-# Current status: public notebook and Assignment 4 edition
+# Course project complete · December 11, 2026
 
-[Home](README.md) · [Three notebooks](README.md#three-notebooks-to-begin) · [Release history](docs/releases/README.md)
+[Home](README.md) · [Final presentation guide](assignments/assignment-05/README.md) · [Closing audit](audit/2026-12-11-course-closeout.md) · [Release history](docs/releases/README.md)
 
-The author authorized public release and repository cleanup on November 14. The current edition includes the Assignment 4 memo, research and AI-use supplement, a public view of the 15 Cerrillos claim reviews, and three notebook entry points. The two guides can be read without running code. The worked notebook retains its fictional example.
+The [five-assignment sequence](assignments/README.md) ends with a proposal for evaluating a public response register. The public record includes the [v0.8 memo and disclosure](assignments/assignment-04/README.md), three notebooks and [15 AI-assisted human decisions](research/cerrillos/assignment-04/README.md). The slides and recording remain private.
 
-The memo proposes a response register and future volunteer trial. No trial, environmental measurement, independent model-accuracy evaluation or course submission is claimed. The 15 case labels are AI-assisted human decisions. The [release audit](audit/2026-11-14-public-release.md) separates source checks, software checks and publication operations.
-
-Assignment 2 v0.11 remains byte-identical to its [lock record](assignments/assignment-02/final-lock-v011.json). Its earlier research verdict is preserved. Earlier build narratives below describe their own dates; they are not current requests for publication approval.
+The [Assignment 2 lock](assignments/assignment-02/final-lock-v011.json) and [research verdict](research/CURRENT.md) remain in force. The proposed trial, agency response times and household water outcomes remain open research questions. Readers can still [report a correction](CONTRIBUTING.md).
 
 <details>
 <summary>Earlier build checkpoints, preserved</summary>

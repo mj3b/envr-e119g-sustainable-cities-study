@@ -1,6 +1,6 @@
 # Project continuity
 
-Current authority: [Cerrillos decision](research/CURRENT.md), [AI systems](methods/AI-SYSTEMS.md), [AI-use log](AI-USE-LOG.md), and [review.2 scope](docs/releases/v0.3.0-review.2.md). Earlier dated planning below remains a continuity record, not a fresh source inspection.
+Current authority: [Cerrillos decision](research/CURRENT.md), [AI systems](methods/AI-SYSTEMS.md), [AI-use log](AI-USE-LOG.md), and [course closeout](docs/releases/v0.5.0.md). Earlier dated planning below remains a continuity record, not a fresh source inspection.
 
 [Home](README.md) / Operational record
 
@@ -11,7 +11,7 @@ Current authority: [Cerrillos decision](research/CURRENT.md), [AI systems](metho
 
 | Instruction | Scope |
 | :--- | :--- |
-| Continue the narrowed Cerrillos court/instrument question | Preserve the approved question and exact non-claims in `research/CURRENT.md`; Memphis is the AI-specific fallback and Red Hill methodological calibration/conditional fallback |
+| Course project complete · preserve the narrowed Cerrillos question | Keep the [research verdict](research/CURRENT.md) and [closing audit](audit/2026-12-11-course-closeout.md) together. A field trial or a study of a later proposal would require its own scope. |
 | Keep maintenance separate from research authorization | The writing update changes documentation; Assignment 2 review prose and substantive claims are unchanged |
 | Use Mark’s writing and register standard | The public title is personal; source lineage and incomplete teaching material remain in the provenance note |
 | Maintain AI-use records with the work | Distinguish direct use, supplied model outputs, prepared tools, deterministic checks and actual human review |

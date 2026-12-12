@@ -891,6 +891,59 @@
       "checks": "Final Word body: 1,378 editable words, 1,405 including 27 timeline words; twelve pages visually checked; new citation and reading-map links present in PDF; S3 technical evidence and canonical Assignment 2 v0.11 preserved. Exact file hashes in the audit.",
       "repository_ci_scope": "Any CI replay of retained case and teaching workflows is a software check, not new source interpretation.",
       "limits": "Seven readings inform the proposed register; they do not establish Cerrillos outcomes. No new case label, fieldwork, resident trial, measured environmental benefit, human scholarly approval, publisher-policy verification or course submission. Availability inventory does not establish full-text inspection of all 30 readings."
+    },
+    {
+      "id": "ACT34",
+      "date": "2026-12-11",
+      "record_created_at": "2026-12-12T02:47:59.852923+00:00",
+      "task": "Document the completed private final presentation",
+      "inputs_description": "Assignment 4, the author’s brief and narration, selected course and public materials, presentation and media preparation records",
+      "output_description": "Private slide deck, speaker notes and narrated recording. Public summary only.",
+      "ai_provider": "OpenAI",
+      "interface": "Codex desktop with local tools and collaborating Codex agents",
+      "model_family": "GPT-6",
+      "resolved_model_id": null,
+      "model_id_limitation": "Exact deployed snapshot, inference settings, token counts and cost unavailable.",
+      "prompt_availability": "Author requests and retained task records informed this summary. Private exchanges excluded. No missing prompts reconstructed.",
+      "ai_contribution": "Assisted with source comparisons, argument structure, script, graphics, presentation layout, rehearsal timing, audio cleanup, timing adjustments and output checks. Mark supplied his own narration and chose the shorter export.",
+      "source_review_scope": "Retrospective description from private records. The course work used selected sources. The public guide keeps the original proceedings distinct from later proposals.",
+      "deterministic_operations": "Slide and note comparisons, rendering, audio and video conversion, duration and transition checks. A stock voice was used for rehearsal timing only.",
+      "live_jev_calls": 0,
+      "human_review": {
+        "basis": "The author selected the recorded version and requested a repository closeout. Standing maintenance authorization is separate from review of evidence.",
+        "new_source_review_decisions": false,
+        "independent_source_review": "not_recorded",
+        "course_submission": "not_performed_by_assistant"
+      }
+    },
+    {
+      "id": "ACT35",
+      "date": "2026-12-11",
+      "record_created_at": "2026-12-12T02:47:59.853359+00:00",
+      "task": "Audit the course repository and prepare the course closeout",
+      "inputs_description": "Baseline ab45238, author request, release and CI metadata, teaching notebook, frozen 15-claim record, public source URLs and earlier reviews",
+      "output_description": "Course closeout, updated navigation and release documentation, source access log, publication review and regenerated assurance receipt",
+      "ai_provider": "OpenAI",
+      "interface": "Codex desktop with local tools and collaborating Codex agents",
+      "model_family": "GPT-6",
+      "resolved_model_id": null,
+      "model_id_limitation": "Exact deployed snapshot, inference settings, token counts and cost unavailable.",
+      "prompt_availability": "Author requests and retained task records informed this summary. Private exchanges excluded. No missing prompts reconstructed.",
+      "ai_contribution": "Codex and collaborating agents inspected the record, cross-checked references and version history, drafted navigation and the final guide, and prepared the release.",
+      "source_review_scope": "See audit/2026-12-11-source-access.json. Direct access failed for five pilot documents and the separate relinquishment decision. Earlier documented readings remain distinct from fresh checks.",
+      "deterministic_operations": "Git history, publication and Markdown checks, claim and manifest comparisons, notebook and fixed-rule case replay, source retrieval and byte checks. CI and publication are established separately by live GitHub records.",
+      "live_jev_calls": 0,
+      "human_review": {
+        "basis": "The author selected the recorded version and requested a repository closeout. Standing maintenance authorization is separate from review of evidence.",
+        "new_source_review_decisions": false,
+        "independent_source_review": "not_recorded",
+        "course_submission": "not_performed_by_assistant"
+      },
+      "runtime_model_calls": 0,
+      "runtime_model_call_scope": "Replay only. AI interpretation and writing are separately disclosed.",
+      "source_inspection_record": "audit/2026-12-11-source-access.json",
+      "study_baseline": "ab45238a817dc239f9ac5710f2b7b84aeb2ca81a",
+      "failures_and_limits": "The GitHub connector returned no workflow list at intake. GitHub CLI confirmed successful prior checks. A local comparison initially treated page fragments as URL differences. Checking the underlying URL resolved these differences without editing the evidence."
     }
   ],
   "performed_without_model_judgment": [
